@@ -1,0 +1,6 @@
+{
+  "name": "Media Splitter",
+  "description": "An app to split MP4 and MP3 files into segments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
